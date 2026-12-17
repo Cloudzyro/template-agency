@@ -25,7 +25,7 @@ export const viewport: Viewport = { themeColor: "#eeede7" };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-US">
+    <html lang="en-GB">
       <body className="min-h-screen antialiased">
         <a
           href="#main"

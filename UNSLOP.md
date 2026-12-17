@@ -18,7 +18,7 @@ Not found: gradients, glows, blobs, pill badges, uppercase tracked labels, emoji
 
 ## Direction
 
-- Product: a Pittsburgh brand and product design studio showing regional businesses and public organizations what it made for clients like them, and asking for a brief.
+- Product: a Sheffield brand and product design studio showing businesses and public organisations across the North what it made for clients like them, and asking for a brief.
 - Character: plain-spoken, measured, sturdy.
 - World: a drafting table and print shop floor: bone paper, black ink, cobalt pencil, title blocks on drawing sheets.
 - Moments: the deliverables themselves, drawn at real proportions in the clients' own colors (dock sign, coffee bag, clinic app, poster, shop bag, rates page).
@@ -36,3 +36,5 @@ Not found: gradients, glows, blobs, pill badges, uppercase tracked labels, emoji
 ## Screenshots
 
 screenshot-2: Kettle Bay Ferries case study, the drawn dock sign and project facts. screenshot-3: Selected work on the home page.
+
+UK rewrite (17 December 2026): Plumbline moved to Kelham Island, Sheffield (Ltd, UK phone and postcode); clients relocated (a bilingual Welsh and English ferry on the Menai Strait, Hebden Bridge bookshop, a building society), budgets in pounds, UK spelling and times.

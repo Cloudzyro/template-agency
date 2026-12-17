@@ -33,7 +33,7 @@ pnpm build      # static site in out/
 - **Project images:** `components/WorkArt.tsx` draws each project. To use photos instead, put them in `public/` and swap the `<WorkArt>` tags for `<img>` tags with alt text.
 - **Brief form:** set `NEXT_PUBLIC_FORM_ENDPOINT` to a form endpoint from Formspree, Basin, a Supabase function or similar. The form sends `name`, `email`, `organization`, `website`, `services`, `budget`, `timeline` and `message` as form data. With no endpoint set, the form shows a short note and opens the visitor's email app with the answers filled in, addressed to the email in `data/site.ts`.
 - **Site address:** set `NEXT_PUBLIC_SITE_URL` (for example `https://www.yourstudio.com`) so the sitemap, canonical links and social previews use your domain.
-- **Colors and fonts:** colors are CSS variables in the `@theme` block at the top of `app/globals.css`. The font is Archivo (self-hosted with Fontsource), used expanded for headlines and condensed for small details.
+- **Colours and fonts:** colours are CSS variables in the `@theme` block at the top of `app/globals.css`. The font is Archivo (self-hosted with Fontsource), used expanded for headlines and condensed for small details.
 - **Social preview image:** replace `public/og.png` (1200 x 630).
 
 Environment variables are read at build time. Locally, put them in `.env.local`:

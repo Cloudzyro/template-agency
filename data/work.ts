@@ -1,5 +1,5 @@
 // Case studies. Every client here is fictional. Replace them with your own.
-// `art` picks the drawing in components/WorkArt.tsx and its colors.
+// `art` picks the drawing in components/WorkArt.tsx and its colours.
 // Results are sample figures for the template; change them to your real ones.
 
 export type ArtKind = "sign" | "package" | "app" | "poster" | "book" | "web";
@@ -29,23 +29,23 @@ export const projects: Project[] = [
     client: "Kettle Bay Ferries",
     title: "Signs a commuter can read from a moving deck",
     year: 2026,
-    sector: "Public transit",
-    location: "Erie, Pennsylvania",
+    sector: "Public transport",
+    location: "Menai Strait, Anglesey",
     duration: "14 months",
     disciplines: ["Identity", "Wayfinding", "Signage"],
     summary:
       "A new identity and wayfinding system for a three-terminal ferry service, built around a numbered route grid that works in fog, glare and two languages.",
     art: { kind: "sign", ground: "#123c4a", ink: "#f2efe6", mark: "#f2b33d", paper: "#d9e4e2" },
     challenge: [
-      "Kettle Bay runs six boats between three terminals. Riders were boarding the wrong boat at the shared dock in Harborcreek, and the old signs, a mix of four eras of lettering, were hard to read in winter fog.",
+      "Kettle Bay runs six boats between three terminals. Passengers were boarding the wrong boat at the shared pier in Porth Elin, and the old signs, a mix of four eras of lettering, were hard to read in winter fog.",
       "The authority also needed a mark that could sit on a hull, a ticket and a phone screen without three separate versions.",
     ],
     approach: {
       intro:
         "We spent the first month riding the routes at different times of day with a light meter and a notebook, then tested every sign at full size on the dock.",
       steps: [
-        { title: "Route numbers first", text: "Each crossing got a number and a color, so the sign, the ticket and the app all say the same short thing: Route 2, Presque Isle." },
-        { title: "A wide, open letter", text: "We drew a set of numerals with open counters that stay legible at 60 meters in low light, and paired them with an existing grotesque for text." },
+        { title: "Route numbers first", text: "Each crossing got a number and a colour, so the sign, the ticket and the app all say the same short thing, in Welsh and English: Route 2, Beaumaris." },
+        { title: "A wide, open letter", text: "We drew a set of numerals with open counters that stay legible at 60 metres in low light, and paired them with an existing grotesque for text." },
         { title: "Built with the fabricator", text: "Panels were specified for enamel on steel, with a template the authority's own shop now uses to make new signs." },
       ],
     },
@@ -63,7 +63,7 @@ export const projects: Project[] = [
     credits: [
       { role: "Creative direction", names: "Tomás Aguirre" },
       { role: "Type and signage", names: "June Park, Wes Hollander" },
-      { role: "Fabrication partner", names: "Lakeside Enamel Works" },
+      { role: "Fabrication partner", names: "Conwy Enamel Works" },
     ],
   },
   {
@@ -72,27 +72,27 @@ export const projects: Project[] = [
     title: "A bag that tells you how the coffee tastes before you open it",
     year: 2026,
     sector: "Food and drink",
-    location: "Pittsburgh, Pennsylvania",
+    location: "Sheffield",
     duration: "5 months",
     disciplines: ["Packaging", "Identity"],
     summary:
-      "Packaging for a small-batch roaster moving into grocery stores, with a taste scale printed on every bag so shoppers can pick without a barista.",
+      "Packaging for a small-batch roaster moving into delis and farm shops, with a taste scale printed on every bag so shoppers can pick without a barista.",
     art: { kind: "package", ground: "#e8d9c4", ink: "#2b1d14", mark: "#b8462e", paper: "#f6efe3" },
     challenge: [
-      "Halden sold almost everything over the counter, where staff explained each coffee. Moving into forty grocery stores meant the bag had to do that talking on its own.",
+      "Halden sold almost everything over the counter, where staff explained each coffee. Moving into forty delis and farm shops meant the bag had to do that talking on its own.",
       "Origins change every season, so the design also had to take a new coffee in a week, without a designer.",
     ],
     approach: {
-      intro: "We sat at the cafe counter for two weekends and wrote down every question people asked about a coffee.",
+      intro: "We sat at the café counter for two weekends and wrote down every question people asked about a coffee.",
       steps: [
         { title: "One scale, five words", text: "Most questions came down to bright or deep, so each bag has a printed scale from bright to deep with a single mark." },
-        { title: "A system, not a set", text: "Bags are one kraft stock with a colored band per origin and a label the roaster prints in house on a standard thermal printer." },
-        { title: "Shelf tested", text: "We mocked up a full grocery shelf in the studio and swapped bags in and out until Halden read from three meters away." },
+        { title: "A system, not a set", text: "Bags are one kraft stock with a coloured band per origin and a label the roaster prints in house on a standard thermal printer." },
+        { title: "Shelf tested", text: "We mocked up a full deli shelf in the studio and swapped bags in and out until Halden read from three metres away." },
       ],
     },
     deliverables: ["Bag system and label template", "Taste scale", "Shelf talkers", "Wholesale price list"],
     results: [
-      { value: "40", label: "grocery stores stocking the range within six months" },
+      { value: "40", label: "delis and farm shops stocking the range within six months" },
       { value: "1 week", label: "to bring a new origin to shelf, down from six" },
       { value: "2x", label: "retail orders compared with the year before" },
     ],
@@ -113,7 +113,7 @@ export const projects: Project[] = [
     title: "Booking a clinic visit in under a minute, on any phone",
     year: 2025,
     sector: "Healthcare",
-    location: "Ohio and West Virginia",
+    location: "South Yorkshire and Derbyshire",
     duration: "9 months",
     disciplines: ["Product design", "Engineering", "Accessibility"],
     summary:
@@ -121,12 +121,12 @@ export const projects: Project[] = [
     art: { kind: "app", ground: "#dfe8e1", ink: "#13261d", mark: "#2f7a54", paper: "#ffffff" },
     challenge: [
       "Most Tidewell patients booked by phone, and hold times reached forty minutes on Monday mornings. An earlier app had been abandoned because it was slow on the phones patients actually own.",
-      "The new one needed to work in English and Spanish, with screen readers, on a five-year-old phone with one bar of signal.",
+      "The new one needed to work in English, Polish and Urdu, with screen readers, on a five-year-old phone with one bar of signal.",
     ],
     approach: {
       intro: "We recruited twenty-four patients through the clinics' front desks and tested on their own phones from the second week.",
       steps: [
-        { title: "Three screens to a booking", text: "Pick a reason, pick a time, confirm. Everything else, from insurance to forms, moved after the booking." },
+        { title: "Three screens to a booking", text: "Pick a reason, pick a time, confirm. Everything else, from GP letters to forms, moved after the booking." },
         { title: "Built light", text: "Our engineers kept each screen under 100 KB, so it loads on a weak connection, and it works as a website before anyone installs anything." },
         { title: "Front desk included", text: "Staff got a simple view of the same schedule, so phone and app bookings never collide." },
       ],
@@ -149,7 +149,7 @@ export const projects: Project[] = [
     title: "A season of posters set from one grid",
     year: 2025,
     sector: "Arts and culture",
-    location: "Pittsburgh, Pennsylvania",
+    location: "Sheffield",
     duration: "Ongoing since 2023",
     disciplines: ["Identity", "Print", "Motion"],
     summary:
@@ -175,7 +175,7 @@ export const projects: Project[] = [
     quote: {
       text: "We stopped briefing posters and started making them. It still looks like us every time.",
       name: "Calvin Reyes",
-      role: "Programming director, Fernhill Music Hall",
+      role: "Programme director, Fernhill Music Hall",
     },
     credits: [
       { role: "Creative direction", names: "Tomás Aguirre" },
@@ -189,14 +189,14 @@ export const projects: Project[] = [
     title: "An independent bookshop that looks like it reads",
     year: 2024,
     sector: "Retail",
-    location: "Morgantown, West Virginia",
+    location: "Hebden Bridge, West Yorkshire",
     duration: "4 months",
     disciplines: ["Identity", "Print", "Retail"],
     summary:
       "A name refresh, identity and shop signage for a second-generation bookshop, with a house series of staff-pick bookmarks.",
     art: { kind: "book", ground: "#2e3a2c", ink: "#f3ecdc", mark: "#e3b04b", paper: "#f3ecdc" },
     challenge: [
-      "Quarry Lane had outgrown its first logo, drawn by the founder in 1989. The new owners wanted something that felt like the same shop to regulars and new to the college town around it.",
+      "Quarry Lane had outgrown its first logo, drawn by the founder in 1989. The new owners wanted something that felt like the same shop to regulars and new to the students and walkers who now fill the town.",
     ],
     approach: {
       intro: "We kept the founder's drawing of the quarry steps and rebuilt everything around it.",
@@ -216,16 +216,16 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "brightwater-credit-union",
-    client: "Brightwater Credit Union",
+    slug: "brightwater-building-society",
+    client: "Brightwater Building Society",
     title: "A bank website written for members, not for banks",
     year: 2024,
     sector: "Financial services",
-    location: "Western Pennsylvania",
+    location: "South Yorkshire",
     duration: "7 months",
     disciplines: ["Website", "Content design", "Engineering"],
     summary:
-      "A rewritten and rebuilt website for a member-owned credit union, with plain rates tables and every form reachable in two clicks.",
+      "A rewritten and rebuilt website for a member-owned building society, with plain rates tables and every form reachable in two clicks.",
     art: { kind: "web", ground: "#e6e9ef", ink: "#14213d", mark: "#c2410c", paper: "#ffffff" },
     challenge: [
       "Brightwater's site had grown to 640 pages, and members called the branches to ask what a page meant. Rates sat in PDFs that were weeks out of date.",
@@ -233,7 +233,7 @@ export const projects: Project[] = [
     approach: {
       intro: "We started with the call logs, not the sitemap.",
       steps: [
-        { title: "Write it plainly", text: "Our writers cut the site to 120 pages and rewrote every one at an eighth-grade reading level, checked with members in the branches." },
+        { title: "Write it plainly", text: "Our writers cut the site to 120 pages and rewrote every one in plain English for a reading age of eleven, checked with members in the branches." },
         { title: "Rates from one source", text: "Rates now come from the core banking system into a single table, so the website, branch screens and statements always agree." },
       ],
     },

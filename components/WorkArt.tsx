@@ -41,7 +41,7 @@ export default function WorkArt({ project, className, label, fit }: Props) {
 export function artAlt(p: Project) {
   const what: Record<string, string> = {
     sign: "a dock sign showing a route number and destination",
-    package: "a coffee bag with a colored origin band and a taste scale",
+    package: "a coffee bag with a coloured origin band and a taste scale",
     app: "a phone showing a three-step clinic booking screen",
     poster: "a concert poster set on a twelve-column grid",
     book: "a paper shop bag and a staff-pick bookmark",
@@ -72,17 +72,17 @@ function Sign({ ground, ink, mark, paper }: C) {
         2
       </text>
       <text x="340" y="186" fontSize="36" fontWeight="500" fill={ink} style={wide}>
-        Presque Isle
+        Beaumaris
       </text>
       <text x="342" y="226" fontSize="22" fill={ink} opacity="0.8" style={body}>
-        Isla Presque
+        Biwmares
       </text>
       <path d="M190 292 H610" stroke={ink} strokeOpacity="0.25" />
       <text x="190" y="334" fontSize="22" fontWeight="500" fill={ink} style={narrow}>
-        Gate B
+        Gate B, Gât B
       </text>
       <text x="610" y="334" textAnchor="end" fontSize="22" fill={ink} opacity="0.8" style={narrow}>
-        Every 30 min, first boat 6:10 am
+        Every 30 min, first boat 6.10am
       </text>
     </g>
   );
@@ -105,7 +105,7 @@ function Package({ ground, ink, mark, paper }: C) {
         Halden
       </text>
       <text x="400" y="262" textAnchor="middle" fontSize="15" fill={ink} opacity="0.75" style={narrow}>
-        Coffee roasters, Pittsburgh
+        Coffee roasters, Sheffield
       </text>
       <text x="400" y="344" textAnchor="middle" fontSize="26" fontWeight="500" fill={paper} style={narrow}>
         Huila, Colombia
@@ -183,7 +183,7 @@ function App({ ground, ink, mark, paper }: C) {
       </text>
       <rect x="314" y="456" width="172" height="44" rx="10" fill={ink} />
       <text x="400" y="484" textAnchor="middle" fontSize="15" fontWeight="500" fill="#fff" style={body}>
-        Book 9:40 am
+        Book 9.40am
       </text>
     </g>
   );
@@ -212,7 +212,7 @@ function Poster({ ground, ink, mark, paper }: C) {
         14
       </text>
       <text x="256" y="336" fontSize="26" fill={ink} style={narrow}>
-        Friday, March
+        March
       </text>
       <path d="M256 372 H544" stroke={ink} strokeWidth="3" />
       <text x="256" y="420" fontSize="38" fontWeight="500" fill={ink} style={wide}>
@@ -222,10 +222,10 @@ function Poster({ ground, ink, mark, paper }: C) {
         Arches
       </text>
       <text x="256" y="522" fontSize="16" fill={ink} style={narrow}>
-        Doors 7 pm
+        Doors 7pm
       </text>
       <text x="544" y="522" textAnchor="end" fontSize="16" fill={ink} style={narrow}>
-        $24, all ages
+        £18, all ages
       </text>
     </g>
   );
@@ -249,7 +249,7 @@ function Book({ ground, ink, mark, paper }: C) {
         Quarry Lane
       </text>
       <text x="328" y="458" textAnchor="middle" fontSize="16" fill={ground} opacity="0.8" style={narrow}>
-        Books since 1989, Morgantown
+        Books since 1989, Hebden Bridge
       </text>
       {/* bookmark */}
       <g transform="rotate(8 560 330)">
@@ -281,11 +281,11 @@ function Book({ ground, ink, mark, paper }: C) {
 
 function Web({ ground, ink, mark, paper }: C) {
   const rows = [
-    ["12-month certificate", "4.15% APY"],
-    ["24-month certificate", "3.90% APY"],
-    ["Savings, any balance", "1.25% APY"],
-    ["New car loan, from", "5.49% APR"],
-    ["Home equity line, from", "7.10% APR"],
+    ["1-year fixed bond", "4.15% AER"],
+    ["2-year fixed bond", "3.90% AER"],
+    ["Easy access saver", "2.25% AER"],
+    ["Car loan, from", "6.9% APR"],
+    ["2-year fixed mortgage, from", "4.49%"],
   ];
   return (
     <g>
@@ -309,7 +309,7 @@ function Web({ ground, ink, mark, paper }: C) {
         Today&apos;s rates
       </text>
       <text x="126" y="244" fontSize="15" fill={ink} opacity="0.7" style={body}>
-        Updated this morning at 8:00. The same rates you see in the branch.
+        Updated this morning at 8.00. The same rates you see in the branch.
       </text>
       {rows.map(([name, rate], i) => {
         const y = 290 + i * 46;

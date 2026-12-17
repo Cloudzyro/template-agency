@@ -4,8 +4,8 @@ export const services = [
   {
     slug: "identity",
     name: "Brand identity",
-    summary: "Names, marks, type and color for organizations that need to be recognized on a shelf, a street or a screen.",
-    includes: ["Research and positioning", "Naming", "Logo and wordmark", "Type and color system", "Brand guidelines your team can use"],
+    summary: "Names, marks, type and colour for organisations that need to be recognised on a shelf, a street or a screen.",
+    includes: ["Research and positioning", "Naming", "Logo and wordmark", "Type and colour system", "Brand guidelines your team can use"],
   },
   {
     slug: "packaging",
@@ -42,7 +42,7 @@ export const process = [
   {
     name: "Sketch",
     weeks: "Weeks 3 to 6",
-    text: "Two or three directions, shown at real size and in real places, never as a slide of logos on gray. We pick one together.",
+    text: "Two or three directions, shown at real size and in real places, never as a slide of logos on grey. We pick one together.",
   },
   {
     name: "Make",
@@ -58,7 +58,7 @@ export const process = [
 
 export const engagement = [
   { name: "Projects", text: "Fixed scope and price, usually 3 to 9 months. Most of our work starts here." },
-  { name: "Retainers", text: "A set number of studio days each month for organizations that ship new things often." },
+  { name: "Retainers", text: "A set number of studio days each month for organisations that launch new things often." },
   { name: "Workshops", text: "A one or two day session to sort out a naming, positioning or product question with your team." },
 ];
 
@@ -89,17 +89,17 @@ export const clients = [
   { name: "Tidewell Community Clinics", sector: "Healthcare" },
   { name: "Fernhill Music Hall", sector: "Arts" },
   { name: "Quarry Lane Books", sector: "Retail" },
-  { name: "Brightwater Credit Union", sector: "Finance" },
-  { name: "Allegheny Riverlands Trust", sector: "Nonprofit" },
-  { name: "Northside Tool Library", sector: "Community" },
+  { name: "Brightwater Building Society", sector: "Finance" },
+  { name: "Loxley Valley Trust", sector: "Charity" },
+  { name: "Heeley Tool Library", sector: "Community" },
   { name: "Carrow Glassworks", sector: "Manufacturing" },
-  { name: "Monongah Valley Schools", sector: "Education" },
+  { name: "Rivelin Valley Schools Trust", sector: "Education" },
   { name: "Pellston Orchards", sector: "Food and drink" },
-  { name: "Three Rivers Rowing Club", sector: "Sport" },
+  { name: "Five Weirs Rowing Club", sector: "Sport" },
 ];
 
 export const studioPage = {
   title: "A studio of eleven at one long table",
   intro:
-    "Plumbline started in 2014 in a borrowed corner of a print shop in the Strip District. Today we're eleven designers, writers and engineers on the third floor of the same building, still close enough to hear the presses.",
+    "Plumbline started in 2014 in a borrowed corner of a print shop on Kelham Island. Today we're eleven designers, writers and engineers on the third floor of the same building, still close enough to hear the presses.",
 };

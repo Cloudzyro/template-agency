@@ -5,7 +5,7 @@ import { clients, studioPage, team, values } from "@/data/studio";
 
 export const metadata: Metadata = {
   title: "Studio",
-  description: "The people at Plumbline, how we work and the organizations we've worked with.",
+  description: "The people at Plumbline, how we work and the organisations we've worked with.",
   alternates: { canonical: "/studio/" },
 };
 

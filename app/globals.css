@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* Colors and type. Change the palette here; every page reads these. */
+/* Colours and type. Change the palette here; every page reads these. */
 @theme {
   --color-bone: #eeede7;
   --color-card: #f7f6f2;

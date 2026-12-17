@@ -4,7 +4,7 @@ import { brief, site } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Start a project",
-  description: "Send Plumbline a short project brief. We reply within two business days.",
+  description: "Send Plumbline a short project brief. We reply within two working days.",
   alternates: { canonical: "/contact/" },
 };
 

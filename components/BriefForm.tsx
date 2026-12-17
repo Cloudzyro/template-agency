@@ -21,7 +21,7 @@ export default function BriefForm() {
       const lines = [
         `Name: ${data.get("name") ?? ""}`,
         `Email: ${data.get("email") ?? ""}`,
-        `Organization: ${data.get("organization") ?? ""}`,
+        `Organisation: ${data.get("organization") ?? ""}`,
         `Website: ${data.get("website") ?? ""}`,
         `Services: ${data.getAll("services").join(", ")}`,
         `Budget: ${data.get("budget") ?? ""}`,
@@ -70,7 +70,7 @@ export default function BriefForm() {
       <div className="grid gap-6 sm:grid-cols-2">
         <Field label="Your name" name="name" autoComplete="name" required />
         <Field label="Email" name="email" type="email" autoComplete="email" required />
-        <Field label="Organization" name="organization" autoComplete="organization" />
+        <Field label="Organisation" name="organization" autoComplete="organization" />
         <Field label="Website" name="website" type="url" autoComplete="url" placeholder="https://" optional />
       </div>
 
